@@ -6635,5 +6635,33 @@
     "relevance_score": 1,
     "relevance_reason": "알레르기 면역요법 임상 결과로 사용자 연구 분야와 무관",
     "processed_at": "2026-11-26T04:34:31.744240+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal": {
+    "korean_summary": "Gilead가 Genesis Molecular AI와의 협업을 확대, 2개 타깃 추가로 계약 규모 최대 13억 달러로 증가.\n추가 선급금 2,500만 달러 지급, 마일스톤 포함 총 최대 13억 달러 규모.\nAI 기반 신약개발 플랫폼과 빅파마 간 대형 협업 계약 증가 추세를 반영.",
+    "category": "M&A",
+    "relevance_score": 3,
+    "relevance_reason": "AI 신약개발 협업 딜로 사용자 연구 분야와 직접 연관성은 낮음",
+    "processed_at": "2026-12-02T17:55:53.512168+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/catalym-raises-153m-race-pfizer-oncology-opportunity": {
+    "korean_summary": "CatalYm이 시리즈 E로 1억 4,080만 유로(약 1억 5,300만 달러)를 조달.\nPfizer와 경쟁하는 종양학 분야 후기 임상 프로그램 자금 확보가 목적.\n암 치료 분야 대형 바이오테크 대비 경쟁 구도 형성, 후기 임상 진입 신호.",
+    "category": "기타",
+    "relevance_score": 2,
+    "relevance_reason": "종양학 펀딩 뉴스이나 사용자 연구 분야(ADC, 단백질 설계, 나노의약)와 직접 연관 없음",
+    "processed_at": "2026-12-02T17:55:57.765987+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/quantum-focused-biotech-qubit-closes-after-6-years": {
+    "korean_summary": "양자컴퓨팅 기반 신약개발 바이오테크 Qubit Pharma가 6년 만에 폐업.\n구체적 재정 수치나 파이프라인 현황은 공개되지 않음.\n양자컴퓨팅 신약개발 분야의 상업화 한계를 보여주는 사례.",
+    "category": "기타",
+    "relevance_score": 1,
+    "relevance_reason": "양자컴퓨팅 신약개발 기업 폐업 소식, 사용자 연구 분야와 거리 있음",
+    "processed_at": "2026-12-02T17:56:01.442908+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study": {
+    "korean_summary": "Argenx가 Vyvgart 후속 약물의 근육질환 대상 P3 임상에서 긍정적 결과 발표.\n구체적 수치는 미공개이나 1차 평가변수 달성 확인.\nVyvgart 성공 이후 파이프라인 확장 전략의 첫 P3 성과.",
+    "category": "임상결과",
+    "relevance_score": 2,
+    "relevance_reason": "근육질환 항체 치료제 임상결과로, 사용자 연구 분야와 직접 연관성 낮음",
+    "processed_at": "2026-12-02T17:56:06.919045+00:00"
   }
 }
