@@ -6663,5 +6663,61 @@
     "relevance_score": 2,
     "relevance_reason": "근육질환 항체 치료제 임상결과로, 사용자 연구 분야와 직접 연관성 낮음",
     "processed_at": "2026-12-02T17:56:06.919045+00:00"
+  },
+  "https://www.fiercebiotech.com/pharma/ardelyx-cuts-20-staff-60m-reorg-it-doubles-down-ibsrela": {
+    "korean_summary": "Ardelyx가 Ibsrela 집중 전략을 위해 전체 인력의 20% 감축 구조조정 단행.\n구조조정 비용 약 6천만 달러 규모, Ibsrela 사업에 자원 집중.\n바이오파마 비용 절감 및 선택과 집중 전략의 일환.",
+    "category": "기타",
+    "relevance_score": 0,
+    "relevance_reason": "인력 구조조정 및 경영 뉴스로 사용자 연구 분야와 무관",
+    "processed_at": "2026-12-03T21:53:35.120134+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/novo-opens-250m-ai-focused-rd-facility-alongside-incubator-program": {
+    "korean_summary": "Novo Nordisk이 미국 매사추세츠 월텀에 2억 5천만 달러 규모 AI 중심 R&D 시설을 개소.\n동시에 신생 바이오테크 육성을 위한 글로벌 인큐베이터 프로그램도 공개.\n유럽 빅파마의 미국 R&D 거점 확장 및 AI 신약개발 투자 흐름 지속.",
+    "category": "빅파마",
+    "relevance_score": 2,
+    "relevance_reason": "AI R&D 시설 확장 뉴스로 사용자 연구 분야와 직접 관련 없음",
+    "processed_at": "2026-12-03T21:53:39.414119+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/lemba-debuts-rna-silencing-platform-spinout-plans": {
+    "korean_summary": "Lemba Therapeutics가 스텔스 모드에서 나와 RNA 침묵화(silencing) 플랫폼 기반 '훈련된 면역(trained immunity)' 억제 전략 공개.\n첫 번째 스핀아웃 Maruva Therapeutics 설립과 함께 연속 스핀아웃 모델 추진, 구체적 임상 단계 및 딜 규모는 미공개.\n면역조절 RNA 치료제 플랫폼 회사 출현, 스핀아웃 연속 창출 모델은 신흥 바이오텍 구조 트렌드로 주목.",
+    "category": "기타",
+    "relevance_score": 2,
+    "relevance_reason": "RNA silencing 플랫폼 뉴스로 사용자 연구 분야(ferritin, ADC, 단백질 설계)와 직접 연관성 낮음",
+    "processed_at": "2026-12-03T21:53:45.411124+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/biogen-cushions-twin-phase-3-systemic-lupus-failures-cutaneous-win": {
+    "korean_summary": "Biogen의 litifilimab이 전신홍반루푸스(SLE) 대상 Phase 3 임상 2건에서 모두 실패.\n다만 피부홍반루푸스(CLE) 대상 별도 피벗 연구에서 예상보다 이른 긍정적 결과 도출.\nSLE 치료제 개발의 높은 임상 실패율을 재확인, Biogen 파이프라인 전략에 타격.",
+    "category": "임상결과",
+    "relevance_score": 1,
+    "relevance_reason": "자가면역질환 항체 임상 결과로, 사용자 연구 분야(ADC, 나노케이지, 단백질 설계)와 직접 관련 없음",
+    "processed_at": "2026-12-03T21:53:50.739369+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/ono-pharma-remains-committed-alzheimers-pill-despite-phase-2-fail": {
+    "korean_summary": "Ono Pharmaceuticals의 후성유전학 조절제가 알츠하이머 P2 임상의 주요 목표 달성에 실패.\n구체적 수치는 미공개이나 1차 평가변수 미달, 회사는 치료제 개발 지속 의지 표명.\n알츠하이머 경구용 신약 개발의 어려움을 재확인하는 사례.",
+    "category": "임상결과",
+    "relevance_score": 1,
+    "relevance_reason": "알츠하이머 임상 실패 뉴스, 사용자 연구 분야와 거의 무관",
+    "processed_at": "2026-12-03T21:53:55.160938+00:00"
+  },
+  "https://www.fiercebiotech.com/medtech/illumina-nabs-fda-green-light-companion-diagnostic-eli-lillys-retevmo": {
+    "korean_summary": "Illumina의 TruSight Oncology Comprehensive 기술이 Eli Lilly의 Retevmo에 대한 동반진단(CDx)으로 FDA 승인 획득.\nRetevmo는 RET 융합 양성 비소세포폐암 등 적응증 보유, TruSight는 차세대 염기서열 분석(NGS) 기반 종양 패널.\n동반진단 시장에서 NGS 기반 플랫폼의 CDx 적용 확대 흐름을 보여주는 사례.",
+    "category": "임상결과",
+    "relevance_score": 1,
+    "relevance_reason": "NGS 기반 동반진단 FDA 승인, 사용자 연구 분야(ferritin/ADC/단백질 설계)와 무관",
+    "processed_at": "2026-12-03T21:54:00.552766+00:00"
+  },
+  "https://www.fiercebiotech.com/medtech/abbott-gets-fda-approval-next-generation-afib-amulet-360-device": {
+    "korean_summary": "Abbott의 차세대 심방세동(AFib) 뇌졸중 예방 기기 Amulet 360이 FDA 승인 획득.\n좌심방이(LAA) 폐쇄 장치로, 심장 판막 비관련 AFib 환자의 뇌졸중 위험 감소 목적.\n의료기기 분야 FDA 승인 소식으로 연구 분야와 무관.",
+    "category": "임상결과",
+    "relevance_score": 0,
+    "relevance_reason": "심장 의료기기 FDA 승인, 사용자 연구 분야(나노의약/단백질 설계/ADC)와 완전 무관",
+    "processed_at": "2026-12-03T21:54:05.286391+00:00"
+  },
+  "https://www.fiercebiotech.com/medtech/vdyne-picks-167m-boost-valve-replacement-tech": {
+    "korean_summary": "VDyne가 삼첨판 역류 치료용 TriNova 경카테터 삼첨판 치환 시스템 개발을 위해 1억 6700만 달러 조달.\n해당 시스템은 삼첨판이 제대로 닫히지 않아 혈액이 역류하는 질환을 치료 대상으로 함.\n심장 판막 의료기기 분야 대형 펀딩, 사용자 연구 분야와 무관.",
+    "category": "기타",
+    "relevance_score": 0,
+    "relevance_reason": "심장 판막 의료기기 펀딩으로 나노의약, 단백질 설계, ADC 등 사용자 연구와 완전 무관",
+    "processed_at": "2026-12-03T21:54:09.766033+00:00"
   }
 }
