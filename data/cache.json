@@ -6719,5 +6719,12 @@
     "relevance_score": 0,
     "relevance_reason": "심장 판막 의료기기 펀딩으로 나노의약, 단백질 설계, ADC 등 사용자 연구와 완전 무관",
     "processed_at": "2026-12-03T21:54:09.766033+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/chinas-jeyou-picks-255m-series-b": {
+    "korean_summary": "중국 상하이 바이오파마 JeYou Pharmaceuticals가 시리즈 B로 17억 위안(2억5500만 달러) 조달.\n올해 두 번째 대규모 펀딩, 임상 단계 10개 프로그램 개발에 사용 예정.\n중국 바이오파마 대형 투자 유치 지속, 임상 파이프라인 확장 흐름.",
+    "category": "기타",
+    "relevance_score": 1,
+    "relevance_reason": "중국 바이오파마 펀딩 뉴스, 사용자 연구 분야와 직접 관련 없음",
+    "processed_at": "2026-12-04T11:20:39.145273+00:00"
   }
 }
