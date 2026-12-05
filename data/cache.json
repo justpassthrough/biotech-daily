@@ -6726,5 +6726,26 @@
     "relevance_score": 1,
     "relevance_reason": "중국 바이오파마 펀딩 뉴스, 사용자 연구 분야와 직접 관련 없음",
     "processed_at": "2026-12-04T11:20:39.145273+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week": {
+    "korean_summary": "Fierce Biotech 기자들이 런던 생명과학 주간 행사 현장을 취재.\n업계 전반 동향 논의, 구체적 데이터나 딜 정보는 없음.\n업계 분위기 전달 목적의 일반 미디어 콘텐츠.",
+    "category": "기타",
+    "relevance_score": 0,
+    "relevance_reason": "업계 행사 현장 보도로 사용자 연구 분야와 무관",
+    "processed_at": "2026-12-05T03:56:49.180069+00:00"
+  },
+  "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego": {
+    "korean_summary": "Bristol Myers Squibb이 샌디에이고에 5.3억 달러 규모의 신규 암 R&D 캠퍼스를 개소.\n해당 시설은 BMS의 암 중점 연구 허브로 운영될 예정이며 구체적 파이프라인 정보는 미공개.\n빅파마의 대규모 R&D 인프라 투자 흐름을 보여주나 특정 기술과의 직접 연관성은 낮음.",
+    "category": "빅파마",
+    "relevance_score": 1,
+    "relevance_reason": "BMS 시설 개소 뉴스로 사용자 연구 분야와 직접 관련 없음",
+    "processed_at": "2026-12-05T03:56:53.738109+00:00"
+  },
+  "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device": {
+    "korean_summary": "Boston Scientific의 SEISMIQ 4CE 관상동맥 IVL 카테터가 FDA 승인 획득.\n중증 석회화 관상동맥질환(CAD) 환자 대상 혈관내 쇄석술 기기.\n의료기기 분야 FDA 승인 사례, 바이오의약품과 무관한 하드웨어 디바이스.",
+    "category": "임상결과",
+    "relevance_score": 0,
+    "relevance_reason": "관상동맥 의료기기 승인으로 사용자 연구 분야와 완전 무관",
+    "processed_at": "2026-12-05T03:56:57.812250+00:00"
   }
 }

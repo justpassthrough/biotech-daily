@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T03:57:02.866472+00:00",
+  "items": [
+    {
+      "source": "Fierce Biotech",
+      "title": "'The Top Line': What went down at London Life Sciences Week?",
+      "link": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+      "summary_en": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry.",
+      "published": "2026-12-04T10:28:00+00:00",
+      "korean_summary": "Fierce Biotech 기자들이 런던 생명과학 주간 행사 현장을 취재.\n업계 전반 동향 논의, 구체적 데이터나 딜 정보는 없음.\n업계 분위기 전달 목적의 일반 미디어 콘텐츠.",
+      "category": "기타",
+      "relevance_score": 0,
+      "relevance_reason": "업계 행사 현장 보도로 사용자 연구 분야와 무관",
+      "processed_at": "2026-12-05T03:56:49.180069+00:00"
+    },
+    {
+      "source": "Fierce Biotech",
+      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+      "link": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+      "summary_en": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery.",
+      "published": "2026-12-04T09:26:00+00:00",
+      "korean_summary": "Bristol Myers Squibb이 샌디에이고에 5.3억 달러 규모의 신규 암 R&D 캠퍼스를 개소.\n해당 시설은 BMS의 암 중점 연구 허브로 운영될 예정이며 구체적 파이프라인 정보는 미공개.\n빅파마의 대규모 R&D 인프라 투자 흐름을 보여주나 특정 기술과의 직접 연관성은 낮음.",
+      "category": "빅파마",
+      "relevance_score": 1,
+      "relevance_reason": "BMS 시설 개소 뉴스로 사용자 연구 분야와 직접 관련 없음",
+      "processed_at": "2026-12-05T03:56:53.738109+00:00"
+    },
+    {
+      "source": "Fierce Biotech",
+      "title": "FDA approves Boston Scientific’s coronary disease device",
+      "link": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
+      "summary_en": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD).",
+      "published": "2026-12-04T08:12:00+00:00",
+      "korean_summary": "Boston Scientific의 SEISMIQ 4CE 관상동맥 IVL 카테터가 FDA 승인 획득.\n중증 석회화 관상동맥질환(CAD) 환자 대상 혈관내 쇄석술 기기.\n의료기기 분야 FDA 승인 사례, 바이오의약품과 무관한 하드웨어 디바이스.",
+      "category": "임상결과",
+      "relevance_score": 0,
+      "relevance_reason": "관상동맥 의료기기 승인으로 사용자 연구 분야와 완전 무관",
+      "processed_at": "2026-12-05T03:56:57.812250+00:00"
+    }
+  ],
+  "overall": [
+    "BMS가 샌디에이고에 5억 3천만 달러 규모의 암 연구개발 시설을 신규 개소하며 빅파마의 oncology 인프라 투자 가속화",
+    "보스턴 사이언티픽의 관상동맥 질환 디바이스가 FDA 승인을 획득하며 심혈관 의료기기 시장 확대 신호",
+    "런던 생명과학 위크 개최로 유럽 바이오텍 허브로서 영국의 존재감 부각 시도"
+  ]
+}
