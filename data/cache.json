@@ -6747,5 +6747,12 @@
     "relevance_score": 0,
     "relevance_reason": "관상동맥 의료기기 승인으로 사용자 연구 분야와 완전 무관",
     "processed_at": "2026-12-05T03:56:57.812250+00:00"
+  },
+  "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors": {
+    "korean_summary": "미국 Medicare가 연속혈당측정기(CGM) 보험 적용 기준 제한을 제안.\nDexcom 주가 15%, Abbott 주가 4% 하락.\nCGM 시장 주요 기업들에 대한 보험 정책 리스크 부각.",
+    "category": "기타",
+    "relevance_score": 0,
+    "relevance_reason": "의료기기 보험 정책 뉴스, 사용자 연구 분야와 무관",
+    "processed_at": "2026-12-07T03:52:39.946150+00:00"
   }
 }
